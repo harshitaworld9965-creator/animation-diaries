@@ -1,4 +1,5 @@
 import './App.css';
+import InTension from './experiments/001-in-tension/InTension';
 
 export default function App() {
   return (
@@ -23,6 +24,8 @@ export default function App() {
           Studies in movement, curious interactions, and things that felt worth making.
         </p>
       </section>
+
+      <InTension />
 
       <footer className='diary__footer'>
         <span>000 experiments / endless possibilites</span>

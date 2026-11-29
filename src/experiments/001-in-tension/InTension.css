@@ -1,0 +1,29 @@
+.in-tension {
+  padding-block: 48px;
+  border-top: 1px solid #24232030;
+}
+
+.in-tension h1 {
+  margin: 0;
+
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(48px, 7vw, 96px);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.06em;
+}
+
+.in-tension canvas {
+  display: block;
+  width: 100%;
+  height: clamp(320px, 50vh, 600px);
+}
+
+.in-tension p {
+  margin: 16px 0 0;
+
+  color: #625f58;
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: center;
+}
