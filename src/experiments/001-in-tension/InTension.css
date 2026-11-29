@@ -1,29 +1,133 @@
 .in-tension {
-  padding-block: 48px;
+  padding-block: 40px 24px;
   border-top: 1px solid #24232030;
+  scroll-margin-top: 24px;
 }
 
-.in-tension h1 {
+.in-tension__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.in-tension__eyebrow {
+  margin: 0 0 16px;
+
+  font-size: 12px;
+  line-height: 1.5;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #625f58;
+}
+
+.in-tension__title {
   margin: 0;
 
   font-family: Georgia, 'Times New Roman', serif;
   font-size: clamp(48px, 7vw, 96px);
   font-style: italic;
   font-weight: 400;
+  line-height: 1.1;
   letter-spacing: -0.06em;
 }
 
-.in-tension canvas {
-  display: block;
-  width: 100%;
-  height: clamp(320px, 50vh, 600px);
+.in-tension__reset {
+  flex-shrink: 0;
+  padding: 10px 18px;
+
+  border: 1px solid #24232060;
+  background: transparent;
+  color: #242320;
+
+  font-size: 13px;
+  transition:
+    color 180ms ease,
+    background-color 180ms ease;
 }
 
-.in-tension p {
-  margin: 16px 0 0;
+.in-tension__reset:hover {
+  color: #f3f0e9;
+  background: #242320;
+}
+
+.in-tension__canvas {
+  display: block;
+  width: 100%;
+  height: clamp(320px, 52vh, 600px);
+  margin-top: 24px;
+
+  touch-action: none;
+  cursor: grab;
+}
+
+.in-tension__canvas.is-dragging {
+  cursor: grabbing;
+}
+
+.in-tension__canvas:focus-visible {
+  outline: 2px solid #bb3927;
+  outline-offset: 4px;
+}
+
+.in-tension__instruction {
+  margin: 12px 0 32px;
 
   color: #625f58;
   font-size: 13px;
-  line-height: 1.6;
+  line-height: 1.7;
   text-align: center;
+}
+
+.in-tension__instruction span {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+}
+
+.in-tension__footer {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.in-tension__caption {
+  margin: 0;
+
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 18px;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.in-tension__techniques {
+  margin: 0;
+
+  color: #625f58;
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: right;
+}
+
+@media (max-width: 600px) {
+  .in-tension__eyebrow {
+    max-width: 200px;
+    font-size: 10px;
+  }
+
+  .in-tension__footer {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .in-tension__techniques {
+    text-align: left;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .in-tension__reset {
+    transition: none;
+  }
 }

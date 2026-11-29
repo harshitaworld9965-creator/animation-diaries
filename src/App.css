@@ -1,9 +1,6 @@
 .diary {
   min-height: 100svh;
   padding: 28px clamp(24px, 6vw, 96px);
-
-  display: flex;
-  flex-direction: column;
 }
 
 .diary__header,
@@ -24,7 +21,6 @@
 }
 
 .diary__intro {
-  flex: 1;
   padding-block: clamp(64px, 12vh, 140px);
 }
 
@@ -60,8 +56,21 @@
   color: #625f58;
 }
 
+.diary__link {
+  display: inline-block;
+  margin-top: 28px;
+
+  font-size: 13px;
+  text-underline-offset: 6px;
+}
+
+.diary__experiments {
+  min-width: 0;
+}
+
 .diary__footer {
-  padding-top: 20px;
+  margin-top: 56px;
+  padding-block: 20px;
   border-top: 1px solid #24232030;
 }
 
@@ -72,7 +81,7 @@
 
   .diary__header,
   .diary__footer {
-    font-size: 9px;
+    font-size: 10px;
   }
 
   .diary__footer {
